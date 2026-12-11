@@ -60,11 +60,15 @@ conda activate geo_diffusion
 ## Citation
 
 ```
-@inproceedings{
-liang2026geometric,
-title={Geometric Decoupling: Diagnosing the Structural Instability of Latent},
-author={Yuanbang Liang and Zhengwen Chen and Yu-Kun Lai},
-booktitle={Forty-third International Conference on Machine Learning},
-year={2026},
+@InProceedings{liang2026geometric,
+  title = 	 {Geometric Decoupling: Diagnosing the Structural Instability of Latent},
+  author =       {Liang, Yuanbang and Chen, Zhengwen and Lai, Yu-Kun},
+  booktitle = 	 {Proceedings of the 43rd International Conference on Machine Learning},
+  pages = 	 {73069--73091},
+  year = 	 {2026},
+  volume = 	 {306},
+  series = 	 {Proceedings of Machine Learning Research},
+  month = 	 {06--11 Jul},
+  publisher =    {PMLR},
 }
 ```
